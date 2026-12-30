@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://qxsgwehfu81k"]
+
+[ext_resource type="Script" uid="uid://dnab16fedqmmn" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://y7ai2c3jkup7" path="res://conductor.gd" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cv1p24q2e5lpu" path="res://gameover.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://j35s0363cm00" path="res://startscreen.tscn" id="4_1bvp3"]
+[ext_resource type="AudioStream" uid="uid://d3quisfqh0o50" path="res://etude-opus-8-no-12-in-d-minor-scriabin-111bpm.mp3" id="4_lquwl"]
+
+[node name="Game" type="Node2D" unique_id=1576535813]
+process_mode = 1
+script = ExtResource("1_0xm2m")
+
+[node name="CanvasLayer" parent="." unique_id=766657083 instance=ExtResource("4_1bvp3")]
+
+[node name="CanvasLayer2" parent="." unique_id=1836992186 instance=ExtResource("3_lquwl")]
+
+[node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=1329002788]
+process_mode = 1
+stream = ExtResource("4_lquwl")
+autoplay = true
+script = ExtResource("3_h2yge")
